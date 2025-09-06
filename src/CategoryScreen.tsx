@@ -17,7 +17,7 @@ function CategoryScreen({ route }) {
             params: {
               category: category.toLowerCase(),
               country: "us",
-              apiKey: "8ea7bdce07674c379d694b9c620d86ad",
+              apiKey: "YOUR API KEY",
             },
           }
         );

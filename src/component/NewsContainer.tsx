@@ -15,7 +15,7 @@ function NewsContainer() {
                 params: {
                     country: "us",
                     q: query,
-                    apiKey: "8ea7bdce07674c379d694b9c620d86ad",
+                    apiKey: "YOUR API KEY",
                 },
             });
             setArticles(res.data.articles);
